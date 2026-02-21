@@ -1,0 +1,120 @@
+{
+  "personal": {
+    "name": "Youssra Khatab",
+    "role": "Dental CAD Designer",
+    "description": "Crafting precision dental restorations where artistry meets digital science. Specializing in CAD/CAM design for crowns, bridges, and full-arch solutions.",
+    "avatar": "🦷"
+  },
+  "navLinks": ["About", "Journey", "Experience", "Portfolio", "Contact"],
+  "journey": [
+    {
+      "year": "2015",
+      "title": "Bachelor of Dental Technology",
+      "place": "University of Dental Sciences",
+      "icon": "🎓",
+      "desc": "Graduated with honors, specializing in prosthetics and restorative dentistry foundations."
+    },
+    {
+      "year": "2017",
+      "title": "CAD/CAM Certification",
+      "place": "Digital Dental Institute",
+      "icon": "💻",
+      "desc": "Intensive training in 3Shape, Exocad & Cerec systems. Mastered full-contour zirconia workflow."
+    },
+    {
+      "year": "2022",
+      "title": "Advanced Implantology Design",
+      "place": "International Implant Academy",
+      "icon": "🦷",
+      "desc": "Specialized coursework in screw-retained implant prosthetics and All-on-4 full-arch solutions."
+    },
+    {
+      "year": "2025",
+      "title": "Aesthetic & Smile Design",
+      "place": "European Academy of Esthetic Dentistry",
+      "icon": "✨",
+      "desc": "Advanced training in digital smile design (DSD) principles and anterior aesthetic workflows."
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Dental CAD Designer",
+      "company": "PrecisionDent Lab",
+      "period": "2022 – Present",
+      "type": "Full-time",
+      "skills": ["3Shape", "Exocad", "Zirconia", "Veneers", "Implants"],
+      "desc": "Lead designer for complex full-arch cases. Responsible for quality control of all digital restorations leaving the lab. Mentoring junior designers."
+    },
+    {
+      "role": "CAD/CAM Technician",
+      "company": "SmileArt Digital Studio",
+      "period": "2020 – 2022",
+      "type": "Full-time",
+      "skills": ["Cerec", "Crowns", "Bridges", "Layering"],
+      "desc": "Designed over 3,000 single-unit and multi-unit restorations. Specialized in aesthetic anterior cases and natural-looking layered zirconia."
+    },
+    {
+      "role": "Freelance Dental Designer",
+      "company": "Independent",
+      "period": "2021 – Present",
+      "type": "Freelance",
+      "skills": ["DSD", "Smile Design", "Consultation"],
+      "desc": "Digital smile makeover design for clinics globally. Combining artistry with technical precision for transformative patient outcomes."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Full-Arch Zirconia Bridge",
+      "category": "Implant Prosthetics",
+      "emoji": "🦷",
+      "desc": "12-unit full-arch screw-retained zirconia bridge. All-on-6 implant solution with custom gingival contouring and natural layering.",
+      "tags": ["3Shape", "Zirconia", "Implants"],
+      "color": "pink"
+    },
+    {
+      "title": "Smile Makeover — 12 Veneers",
+      "category": "Aesthetic Design",
+      "emoji": "✨",
+      "desc": "Complete digital smile design using DSD protocol. Characterized enamel layering with individual tooth characterization for ultimate natural aesthetics.",
+      "tags": ["DSD", "Veneers", "Exocad"],
+      "color": "lavender"
+    },
+    {
+      "title": "Posterior Crown Series",
+      "category": "Restorative",
+      "emoji": "💎",
+      "desc": "High-strength monolithic zirconia crowns optimized for occlusion. 50+ unit series for full-mouth reconstruction patient.",
+      "tags": ["Cerec", "Monolithic", "CAD"],
+      "color": "coral"
+    },
+    {
+      "title": "Anterior Bridge — 6 Unit",
+      "category": "Aesthetic Bridge",
+      "emoji": "🌸",
+      "desc": "Layered zirconia anterior bridge with custom staining and glazing guide. Exceptional translucency matching natural dentition.",
+      "tags": ["Aesthetic", "Bridge", "Layered"],
+      "color": "rose"
+    },
+    {
+      "title": "Implant-Supported Overdenture",
+      "category": "Full-Arch",
+      "emoji": "🔬",
+      "desc": "Bar-retained overdenture designed with biomechanical precision. Optimized for long-term implant health and patient comfort.",
+      "tags": ["Overdenture", "Implants", "3Shape"],
+      "color": "mint"
+    },
+    {
+      "title": "Digital Smile Library",
+      "category": "Template Design",
+      "emoji": "📐",
+      "desc": "Custom tooth library with 32 characterized tooth shapes, developed for consistent branding across lab productions.",
+      "tags": ["Exocad", "Library", "Design"],
+      "color": "lavender"
+    }
+  ],
+  "contact": {
+    "email": "sara@design.com",
+    "linkedin": "/in/sara-design",
+    "instagram": "@sara.cad"
+  }
+}
